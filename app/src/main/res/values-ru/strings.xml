@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Sentinel Lab</string>
+    <string name="nav_markets">Рынки</string>
+    <string name="nav_strategies">Стратегии</string>
+    <string name="nav_trade">Торговля</string>
+    <string name="nav_portfolio">Портфель</string>
+    <string name="nav_quant_lab">Лаборатория</string>
+    <string name="feed_live_api">Live API (Binance)</string>
+    <string name="feed_simulation">Симуляция</string>
+    <string name="btn_long_buy">ЛОНГ / КУПИТЬ</string>
+    <string name="btn_short_sell">ШОРТ / ПРОДАТЬ</string>
+</resources>

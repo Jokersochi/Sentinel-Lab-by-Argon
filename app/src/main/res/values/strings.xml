@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Sentinel Lab</string>
+    <string name="nav_markets">Markets</string>
+    <string name="nav_strategies">Strategies</string>
+    <string name="nav_trade">Trade</string>
+    <string name="nav_portfolio">Portfolio</string>
+    <string name="nav_quant_lab">Quant Lab</string>
+    <string name="feed_live_api">Live API (Binance)</string>
+    <string name="feed_simulation">Simulation</string>
+    <string name="btn_long_buy">LONG / BUY</string>
+    <string name="btn_short_sell">SHORT / SELL</string>
+</resources>
+
